@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    {
+      "id": "title-bgm",
+      "title": "Smiling-Swinging!! (TitleVer.)",
+      "archiveSource": "bgm.xp3#93 (bgm91.opus)",
+      "path": "/common/title-bgm.opus",
+      "bitrate": "32k",
+      "durationMs": 256810,
+      "sourceBytes": 4154369,
+      "bytes": 1078545
+    },
+    {
+      "id": "opening-bgm",
+      "title": "Smiling-Swinging!! (OP)",
+      "archiveSource": "bgm.xp3#100 (SongOP.opus)",
+      "path": "/common/opening-bgm.opus",
+      "bitrate": "32k",
+      "durationMs": 93000,
+      "sourceBytes": 1504635,
+      "bytes": 376222
+    }
+  ],
+  "totalBytes": 1454767
+}

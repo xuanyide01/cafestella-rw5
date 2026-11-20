@@ -1,0 +1,13 @@
+.qa/
+build/
+dist/
+handoff-to-deepseek/
+node_modules/
+probe/
+reports/stop0/*.json
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

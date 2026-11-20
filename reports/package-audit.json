@@ -1,0 +1,21 @@
+{
+  "file": "com.antigravity.cafestella.rw5.debug.0.1.1.rpk",
+  "version": "0.1.1",
+  "bytes": 21729633,
+  "expandedBytes": 26148907,
+  "entries": 3095,
+  "sha256": "f774c3408e10f669730c0fd984723463f1b9c771157237adf1b37eb70763cac7",
+  "certificateSha256": "4e8e1ee24968b0dad6d0956a7e14d848b38b22a203f39c389a45d8737bdc4585",
+  "zipCRCValid": true,
+  "outerSignatureValid": true,
+  "innerSignatureValid": true,
+  "allFileDigestsValid": true,
+  "signedFiles": 2955,
+  "commonFilesMatchSource": true,
+  "decodedImages": 2483,
+  "fontCoverageStrings": 145957,
+  "circularIcon": true,
+  "galleryGroups": 121,
+  "galleryImages": 1631,
+  "physicalDeviceTested": false
+}

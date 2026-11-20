@@ -1,0 +1,16 @@
+{
+  "requested": 5444,
+  "mapped": 5443,
+  "uniqueFilesBeforeAtlas": 5224,
+  "imageBytesBeforeAtlas": 20498552,
+  "unresolved": 1,
+  "adultPendingPlaceholders": 0,
+  "censoredAllAges": 0,
+  "galleryGroups": 121,
+  "maxPatchSize": [
+    204,
+    84
+  ],
+  "jpegQuality": 20,
+  "portraitColors": 256
+}

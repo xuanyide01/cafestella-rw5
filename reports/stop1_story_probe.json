@@ -1,0 +1,6810 @@
+{
+  "scriptCount": 69,
+  "selects": [
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*part_002_sel1",
+      "selects": [
+        {
+          "language": [
+            null,
+            {
+              "searchtext": " Part with the memories.",
+              "speechtext": " Part with the memories.",
+              "text": " Part with the memories.",
+              "textlength": 24
+            },
+            {
+              "searchtext": "交出记忆",
+              "speechtext": "交出记忆",
+              "text": "交出记忆",
+              "textlength": 4
+            },
+            {
+              "searchtext": "交出記憶",
+              "speechtext": "交出記憶",
+              "text": "交出記憶",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "002.ループver1.07.ks",
+          "tag": "002_01A",
+          "target": "*002_01_com",
+          "text": "記憶を差し出す"
+        },
+        {
+          "language": [
+            null,
+            {
+              "searchtext": " Part with my head.",
+              "speechtext": " Part with my head.",
+              "text": " Part with my head.",
+              "textlength": 19
+            },
+            {
+              "searchtext": "交出脑袋",
+              "speechtext": "交出脑袋",
+              "text": "交出脑袋",
+              "textlength": 4
+            },
+            {
+              "searchtext": "交出腦袋",
+              "speechtext": "交出腦袋",
+              "text": "交出腦袋",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "002.ループver1.07.ks",
+          "tag": "002_01B",
+          "target": "*002_01_com",
+          "text": "首ごと差し出す"
+        }
+      ]
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummyselect1",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s003*part_003_sel1\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " Decline the job offer",
+              "speechtext": " Decline the job offer",
+              "text": " Decline the job offer",
+              "textlength": 22
+            },
+            {
+              "searchtext": "拒绝邀请",
+              "speechtext": "拒绝邀请",
+              "text": "拒绝邀请",
+              "textlength": 4
+            },
+            {
+              "searchtext": "拒絕邀請",
+              "speechtext": "拒絕邀請",
+              "text": "拒絕邀請",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "s003*part_003_sel1:1",
+          "target": "*003_01A",
+          "text": "バイトの誘いを断る"
+        },
+        {
+          "exp": "SetBranchFlags(\"s003*part_003_sel1\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " Accept the job offer",
+              "speechtext": " Accept the job offer",
+              "text": " Accept the job offer",
+              "textlength": 21
+            },
+            {
+              "searchtext": "接受邀请",
+              "speechtext": "接受邀请",
+              "text": "接受邀请",
+              "textlength": 4
+            },
+            {
+              "searchtext": "接受邀請",
+              "speechtext": "接受邀請",
+              "text": "接受邀請",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "s003*part_003_sel1:2",
+          "target": "*003_01B",
+          "text": "バイトの誘いを受ける"
+        }
+      ]
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummyselect2",
+      "selects": [
+        {
+          "language": [
+            null,
+            {
+              "searchtext": " Decline the job offer",
+              "speechtext": " Decline the job offer",
+              "text": " Decline the job offer",
+              "textlength": 22
+            },
+            {
+              "searchtext": "拒绝邀请",
+              "speechtext": "拒绝邀请",
+              "text": "拒绝邀请",
+              "textlength": 4
+            },
+            {
+              "searchtext": "拒絕邀請",
+              "speechtext": "拒絕邀請",
+              "text": "拒絕邀請",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "003_01A",
+          "target": "*003_01A",
+          "text": "バイトの誘いを断る"
+        },
+        {
+          "language": [
+            null,
+            {
+              "searchtext": " Accept the job offer",
+              "speechtext": " Accept the job offer",
+              "text": " Accept the job offer",
+              "textlength": 21
+            },
+            {
+              "searchtext": "接受邀请",
+              "speechtext": "接受邀请",
+              "text": "接受邀请",
+              "textlength": 4
+            },
+            {
+              "searchtext": "接受邀請",
+              "speechtext": "接受邀請",
+              "text": "接受邀請",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "003_01B",
+          "target": "*003_01B",
+          "text": "バイトの誘いを受ける"
+        }
+      ]
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummyselect3",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s003*part_003_sel2\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " The omelet rice",
+              "speechtext": " The omelet rice",
+              "text": " The omelet rice",
+              "textlength": 16
+            },
+            {
+              "searchtext": "品尝蛋包饭",
+              "speechtext": "品尝蛋包饭",
+              "text": "品尝蛋包饭",
+              "textlength": 5
+            },
+            {
+              "searchtext": "品嚐蛋包飯",
+              "speechtext": "品嚐蛋包飯",
+              "text": "品嚐蛋包飯",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "s003*part_003_sel2:1",
+          "target": "*003_02A",
+          "text": "オムライスの味を"
+        },
+        {
+          "exp": "SetBranchFlags(\"s003*part_003_sel2\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " The black tea",
+              "speechtext": " The black tea",
+              "text": " The black tea",
+              "textlength": 14
+            },
+            {
+              "searchtext": "品尝红茶",
+              "speechtext": "品尝红茶",
+              "text": "品尝红茶",
+              "textlength": 4
+            },
+            {
+              "searchtext": "品嚐紅茶",
+              "speechtext": "品嚐紅茶",
+              "text": "品嚐紅茶",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "s003*part_003_sel2:2",
+          "target": "*003_02B",
+          "text": "紅茶の味を"
+        }
+      ]
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummyselect4",
+      "selects": [
+        {
+          "exp": "f.sel03_flag = 0 , f.kan_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " The omelet rice",
+              "speechtext": " The omelet rice",
+              "text": " The omelet rice",
+              "textlength": 16
+            },
+            {
+              "searchtext": "品尝蛋包饭",
+              "speechtext": "品尝蛋包饭",
+              "text": "品尝蛋包饭",
+              "textlength": 5
+            },
+            {
+              "searchtext": "品嚐蛋包飯",
+              "speechtext": "品嚐蛋包飯",
+              "text": "品嚐蛋包飯",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "003_02A",
+          "target": "*003_02A",
+          "text": "オムライスの味を"
+        },
+        {
+          "exp": "f.sel03_flag = 1 , f.nat_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " The black tea",
+              "speechtext": " The black tea",
+              "text": " The black tea",
+              "textlength": 14
+            },
+            {
+              "searchtext": "品尝红茶",
+              "speechtext": "品尝红茶",
+              "text": "品尝红茶",
+              "textlength": 4
+            },
+            {
+              "searchtext": "品嚐紅茶",
+              "speechtext": "品嚐紅茶",
+              "text": "品嚐紅茶",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "003.決断ver1.07.ks",
+          "tag": "003_02B",
+          "target": "*003_02B",
+          "text": "紅茶の味を"
+        }
+      ]
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummyselect1",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel1\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Mei",
+              "speechtext": " Practice with Mei",
+              "text": " Practice with Mei",
+              "textlength": 18
+            },
+            {
+              "searchtext": "陪爱衣练习",
+              "speechtext": "陪爱衣练习",
+              "text": "陪爱衣练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪愛衣練習",
+              "speechtext": "陪愛衣練習",
+              "text": "陪愛衣練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel1:1",
+          "target": "*007_01A",
+          "text": "愛衣の練習に"
+        },
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel1\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Nozomi",
+              "speechtext": " Practice with Nozomi",
+              "text": " Practice with Nozomi",
+              "textlength": 21
+            },
+            {
+              "searchtext": "陪小希练习",
+              "speechtext": "陪小希练习",
+              "text": "陪小希练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪小希練習",
+              "speechtext": "陪小希練習",
+              "text": "陪小希練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel1:2",
+          "target": "*007_01B",
+          "text": "希の練習に"
+        },
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel1\",3)",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Kanna",
+              "speechtext": " Practice with Kanna",
+              "text": " Practice with Kanna",
+              "textlength": 20
+            },
+            {
+              "searchtext": "陪栞那练习",
+              "speechtext": "陪栞那练习",
+              "text": "陪栞那练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪栞那練習",
+              "speechtext": "陪栞那練習",
+              "text": "陪栞那練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 2,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel1:3",
+          "target": "*007_01C",
+          "text": "栞那の練習に"
+        }
+      ]
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummyselect2",
+      "selects": [
+        {
+          "exp": "f.sel_flag = 0 , f.mei_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Mei",
+              "speechtext": " Practice with Mei",
+              "text": " Practice with Mei",
+              "textlength": 18
+            },
+            {
+              "searchtext": "陪爱衣练习",
+              "speechtext": "陪爱衣练习",
+              "text": "陪爱衣练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪愛衣練習",
+              "speechtext": "陪愛衣練習",
+              "text": "陪愛衣練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_01A",
+          "target": "*007_01A",
+          "text": "愛衣の練習に"
+        },
+        {
+          "exp": "f.sel_flag = 1 , f.noz_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Nozomi",
+              "speechtext": " Practice with Nozomi",
+              "text": " Practice with Nozomi",
+              "textlength": 21
+            },
+            {
+              "searchtext": "陪小希练习",
+              "speechtext": "陪小希练习",
+              "text": "陪小希练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪小希練習",
+              "speechtext": "陪小希練習",
+              "text": "陪小希練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_01B",
+          "target": "*007_01B",
+          "text": "希の練習に"
+        },
+        {
+          "exp": "f.sel_flag = 2 , f.kan_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice with Kanna",
+              "speechtext": " Practice with Kanna",
+              "text": " Practice with Kanna",
+              "textlength": 20
+            },
+            {
+              "searchtext": "陪栞那练习",
+              "speechtext": "陪栞那练习",
+              "text": "陪栞那练习",
+              "textlength": 5
+            },
+            {
+              "searchtext": "陪栞那練習",
+              "speechtext": "陪栞那練習",
+              "text": "陪栞那練習",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 2,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_01C",
+          "target": "*007_01C",
+          "text": "栞那の練習に"
+        }
+      ]
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummyselect3",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel2\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice cooking as usual.",
+              "speechtext": " Practice cooking as usual.",
+              "text": " Practice cooking as usual.",
+              "textlength": 27
+            },
+            {
+              "searchtext": "照常练习",
+              "speechtext": "照常练习",
+              "text": "照常练习",
+              "textlength": 4
+            },
+            {
+              "searchtext": "照常練習",
+              "speechtext": "照常練習",
+              "text": "照常練習",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel2:1",
+          "target": "*007_02A",
+          "text": "いつも通りに"
+        },
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel2\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " Take a short break first.",
+              "speechtext": " Take a short break first.",
+              "text": " Take a short break first.",
+              "textlength": 26
+            },
+            {
+              "searchtext": "先休息一会儿",
+              "speechtext": "先休息一会儿",
+              "text": "先休息一会儿",
+              "textlength": 6
+            },
+            {
+              "searchtext": "先休息一會",
+              "speechtext": "先休息一會",
+              "text": "先休息一會",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel2:2",
+          "target": "*007_02B",
+          "text": "ちょっと休憩してから"
+        },
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel2\",3)",
+          "language": [
+            null,
+            {
+              "searchtext": " Hone my waiter skills.",
+              "speechtext": " Hone my waiter skills.",
+              "text": " Hone my waiter skills.",
+              "textlength": 23
+            },
+            {
+              "searchtext": "接待也需要练习",
+              "speechtext": "接待也需要练习",
+              "text": "接待也需要练习",
+              "textlength": 7
+            },
+            {
+              "searchtext": "接待也需要練習",
+              "speechtext": "接待也需要練習",
+              "text": "接待也需要練習",
+              "textlength": 7
+            }
+          ],
+          "render": 1,
+          "selidx": 2,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel2:3",
+          "target": "*007_02C",
+          "text": "給仕の練習も必要"
+        },
+        {
+          "exp": "SetBranchFlags(\"s007*part_007_sel2\",4)",
+          "language": [
+            null,
+            {
+              "searchtext": " Check on the dining floor.",
+              "speechtext": " Check on the dining floor.",
+              "text": " Check on the dining floor.",
+              "textlength": 27
+            },
+            {
+              "searchtext": "去用餐区看看",
+              "speechtext": "去用餐区看看",
+              "text": "去用餐区看看",
+              "textlength": 6
+            },
+            {
+              "searchtext": "去用餐區看看",
+              "speechtext": "去用餐區看看",
+              "text": "去用餐區看看",
+              "textlength": 6
+            }
+          ],
+          "render": 1,
+          "selidx": 3,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "s007*part_007_sel2:4",
+          "target": "*007_02D",
+          "text": "フロアに顔を出す"
+        }
+      ]
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummyselect4",
+      "selects": [
+        {
+          "exp": "f.sel_flag = 0 , f.kan_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Practice cooking as usual.",
+              "speechtext": " Practice cooking as usual.",
+              "text": " Practice cooking as usual.",
+              "textlength": 27
+            },
+            {
+              "searchtext": "照常练习",
+              "speechtext": "照常练习",
+              "text": "照常练习",
+              "textlength": 4
+            },
+            {
+              "searchtext": "照常練習",
+              "speechtext": "照常練習",
+              "text": "照常練習",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_02A",
+          "target": "*007_02A",
+          "text": "いつも通りに"
+        },
+        {
+          "exp": "f.sel_flag = 1 , f.nat_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Take a short break first.",
+              "speechtext": " Take a short break first.",
+              "text": " Take a short break first.",
+              "textlength": 26
+            },
+            {
+              "searchtext": "先休息一会儿",
+              "speechtext": "先休息一会儿",
+              "text": "先休息一会儿",
+              "textlength": 6
+            },
+            {
+              "searchtext": "先休息一會",
+              "speechtext": "先休息一會",
+              "text": "先休息一會",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_02B",
+          "target": "*007_02B",
+          "text": "ちょっと休憩してから"
+        },
+        {
+          "exp": "f.sel_flag = 2 , f.noz_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Hone my waiter skills.",
+              "speechtext": " Hone my waiter skills.",
+              "text": " Hone my waiter skills.",
+              "textlength": 23
+            },
+            {
+              "searchtext": "接待也需要练习",
+              "speechtext": "接待也需要练习",
+              "text": "接待也需要练习",
+              "textlength": 7
+            },
+            {
+              "searchtext": "接待也需要練習",
+              "speechtext": "接待也需要練習",
+              "text": "接待也需要練習",
+              "textlength": 7
+            }
+          ],
+          "render": 1,
+          "selidx": 2,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_02C",
+          "target": "*007_02C",
+          "text": "給仕の練習も必要"
+        },
+        {
+          "exp": "f.sel_flag = 3 , f.mei_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Check on the dining floor.",
+              "speechtext": " Check on the dining floor.",
+              "text": " Check on the dining floor.",
+              "textlength": 27
+            },
+            {
+              "searchtext": "去用餐区看看",
+              "speechtext": "去用餐区看看",
+              "text": "去用餐区看看",
+              "textlength": 6
+            },
+            {
+              "searchtext": "去用餐區看看",
+              "speechtext": "去用餐區看看",
+              "text": "去用餐區看看",
+              "textlength": 6
+            }
+          ],
+          "render": 1,
+          "selidx": 3,
+          "storage": "007.練習中ver1.04.ks",
+          "tag": "007_02D",
+          "target": "*007_02D",
+          "text": "フロアに顔を出す"
+        }
+      ]
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummyselect1",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s010*part_010_sel1\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " Take my break now",
+              "speechtext": " Take my break now",
+              "text": " Take my break now",
+              "textlength": 18
+            },
+            {
+              "searchtext": "先去休息",
+              "speechtext": "先去休息",
+              "text": "先去休息",
+              "textlength": 4
+            },
+            {
+              "searchtext": "先去休息",
+              "speechtext": "先去休息",
+              "text": "先去休息",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "010.オープンver1.04.ks",
+          "tag": "s010*part_010_sel1:1",
+          "target": "*010_01A",
+          "text": "休憩を取らせてもらう"
+        },
+        {
+          "exp": "SetBranchFlags(\"s010*part_010_sel1\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " Let Suzune-san go first",
+              "speechtext": " Let Suzune-san go first",
+              "text": " Let Suzune-san go first",
+              "textlength": 24
+            },
+            {
+              "searchtext": "让凉音姐先休息",
+              "speechtext": "让凉音姐先休息",
+              "text": "让凉音姐先休息",
+              "textlength": 7
+            },
+            {
+              "searchtext": "讓涼音姐先休息",
+              "speechtext": "讓涼音姐先休息",
+              "text": "讓涼音姐先休息",
+              "textlength": 7
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "010.オープンver1.04.ks",
+          "tag": "s010*part_010_sel1:2",
+          "target": "*010_01B",
+          "text": "先に涼音さんから"
+        }
+      ]
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummyselect2",
+      "selects": [
+        {
+          "exp": "f.sel10_flag = 0 , f.mei_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Take my break now",
+              "speechtext": " Take my break now",
+              "text": " Take my break now",
+              "textlength": 18
+            },
+            {
+              "searchtext": "先去休息",
+              "speechtext": "先去休息",
+              "text": "先去休息",
+              "textlength": 4
+            },
+            {
+              "searchtext": "先去休息",
+              "speechtext": "先去休息",
+              "text": "先去休息",
+              "textlength": 4
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "010.オープンver1.04.ks",
+          "tag": "010_01A",
+          "target": "*010_01A",
+          "text": "休憩を取らせてもらう"
+        },
+        {
+          "exp": "f.sel10_flag = 1 , f.nat_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Let Suzune-san go first",
+              "speechtext": " Let Suzune-san go first",
+              "text": " Let Suzune-san go first",
+              "textlength": 24
+            },
+            {
+              "searchtext": "让凉音姐先休息",
+              "speechtext": "让凉音姐先休息",
+              "text": "让凉音姐先休息",
+              "textlength": 7
+            },
+            {
+              "searchtext": "讓涼音姐先休息",
+              "speechtext": "讓涼音姐先休息",
+              "text": "讓涼音姐先休息",
+              "textlength": 7
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "010.オープンver1.04.ks",
+          "tag": "010_01B",
+          "target": "*010_01B",
+          "text": "先に涼音さんから"
+        }
+      ]
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummyselect1",
+      "selects": [
+        {
+          "exp": "SetBranchFlags(\"s013*part_013_sel1\",1)",
+          "language": [
+            null,
+            {
+              "searchtext": " Walk Nozomi home",
+              "speechtext": " Walk Nozomi home",
+              "text": " Walk Nozomi home",
+              "textlength": 17
+            },
+            {
+              "searchtext": "送小希回去",
+              "speechtext": "送小希回去",
+              "text": "送小希回去",
+              "textlength": 5
+            },
+            {
+              "searchtext": "送小希回去",
+              "speechtext": "送小希回去",
+              "text": "送小希回去",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "013.テスト勉強ver1.03.ks",
+          "tag": "s013*part_013_sel1:1",
+          "target": "*013_01A",
+          "text": "希を送る"
+        },
+        {
+          "exp": "SetBranchFlags(\"s013*part_013_sel1\",2)",
+          "language": [
+            null,
+            {
+              "searchtext": " Go back with Suzune-san",
+              "speechtext": " Go back with Suzune-san",
+              "text": " Go back with Suzune-san",
+              "textlength": 24
+            },
+            {
+              "searchtext": "和凉音姐一起回去",
+              "speechtext": "和凉音姐一起回去",
+              "text": "和凉音姐一起回去",
+              "textlength": 8
+            },
+            {
+              "searchtext": "和涼音姐一起回去",
+              "speechtext": "和涼音姐一起回去",
+              "text": "和涼音姐一起回去",
+              "textlength": 8
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "013.テスト勉強ver1.03.ks",
+          "tag": "s013*part_013_sel1:2",
+          "target": "*013_01B",
+          "text": "涼音さんと帰る"
+        }
+      ]
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummyselect2",
+      "selects": [
+        {
+          "exp": "f.sel_flag = 0 , f.noz_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Walk Nozomi home",
+              "speechtext": " Walk Nozomi home",
+              "text": " Walk Nozomi home",
+              "textlength": 17
+            },
+            {
+              "searchtext": "送小希回去",
+              "speechtext": "送小希回去",
+              "text": "送小希回去",
+              "textlength": 5
+            },
+            {
+              "searchtext": "送小希回去",
+              "speechtext": "送小希回去",
+              "text": "送小希回去",
+              "textlength": 5
+            }
+          ],
+          "render": 1,
+          "selidx": 0,
+          "storage": "013.テスト勉強ver1.03.ks",
+          "tag": "013_01A",
+          "target": "*013_01A",
+          "text": "希を送る"
+        },
+        {
+          "exp": "f.sel_flag = 1 , f.suz_flag ++",
+          "language": [
+            null,
+            {
+              "searchtext": " Go back with Suzune-san",
+              "speechtext": " Go back with Suzune-san",
+              "text": " Go back with Suzune-san",
+              "textlength": 24
+            },
+            {
+              "searchtext": "和凉音姐一起回去",
+              "speechtext": "和凉音姐一起回去",
+              "text": "和凉音姐一起回去",
+              "textlength": 8
+            },
+            {
+              "searchtext": "和涼音姐一起回去",
+              "speechtext": "和涼音姐一起回去",
+              "text": "和涼音姐一起回去",
+              "textlength": 8
+            }
+          ],
+          "render": 1,
+          "selidx": 1,
+          "storage": "013.テスト勉強ver1.03.ks",
+          "tag": "013_01B",
+          "target": "*013_01B",
+          "text": "涼音さんと帰る"
+        }
+      ]
+    }
+  ],
+  "adultOrXRefs": [
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_107.栞那07（復活）ver1.03.ks",
+        "target": "*part_107",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*dummy2",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_108.栞那08（同棲）ver1.00.ks",
+        "target": "*part_108",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*dummy3",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*part_110",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy3",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_111.栞那11（父と息子）ver1.00.ks",
+        "target": "*part_111",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*part_208",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*part_209",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*dummy3",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*part_210",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*part_211",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*part_213",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート004 - ver4.0.ks",
+        "target": "*part_304",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*dummy3",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート005 - ver3.0.ks",
+        "target": "*part_305",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*dummy3",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート008 - ver3.0.ks",
+        "target": "*part_308",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*dummy2",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_409.愛衣√09.ks",
+        "target": "*part_409",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_410.愛衣√10.ks",
+        "target": "*part_410",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_411.愛衣√11.ks",
+        "target": "*part_411",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy4",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_502.涼音（進展）.ks",
+        "target": "*part_502",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy5",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_503.涼音（悩み）.ks",
+        "target": "*part_503",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy5",
+      "kind": "next",
+      "data": {
+        "eval": "checkAdult()",
+        "storage": "x_504.涼音（恋人）.ks",
+        "target": "*part_504",
+        "type": 0
+      }
+    }
+  ],
+  "movies": [
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*002_01_com",
+      "line": [
+        "beforemovie",
+        "flag",
+        "movie_op"
+      ]
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*002_01_com",
+      "line": [
+        "sysmovie",
+        "file",
+        "OP",
+        "flag",
+        "movie_op",
+        "bgmflag",
+        "SongOP"
+      ]
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter_kanH5_after:2",
+      "line": [
+        "beforemovie",
+        "flag",
+        "ed1_kan"
+      ]
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter_kanH5_after:2",
+      "line": [
+        "sysmovie",
+        "file",
+        "栞那EDムービー",
+        "flag",
+        "ed1_kan",
+        "bgmflag",
+        null
+      ]
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-4_nat:2",
+      "line": [
+        "beforemovie",
+        "flag",
+        "ed2_nat"
+      ]
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-4_nat:2",
+      "line": [
+        "sysmovie",
+        "file",
+        "ナツメEDムービー",
+        "flag",
+        "ed2_nat",
+        "bgmflag",
+        null
+      ]
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*chapter8-3_noz:2",
+      "line": [
+        "beforemovie",
+        "flag",
+        "ed3_noz"
+      ]
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*chapter8-3_noz:2",
+      "line": [
+        "sysmovie",
+        "file",
+        "希EDムービー",
+        "flag",
+        "ed3_noz",
+        "bgmflag",
+        null
+      ]
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*chapter9-1_mei:2",
+      "line": [
+        "beforemovie",
+        "flag",
+        "ed4_mei"
+      ]
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*chapter9-1_mei:2",
+      "line": [
+        "sysmovie",
+        "file",
+        "愛衣EDムービー",
+        "flag",
+        "ed4_mei",
+        "bgmflag",
+        null
+      ]
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*chapter9-2_suz:2",
+      "line": [
+        "beforemovie",
+        "flag",
+        "ed5_suz"
+      ]
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*chapter9-2_suz:2",
+      "line": [
+        "sysmovie",
+        "file",
+        "涼音EDムービー",
+        "flag",
+        "ed5_suz",
+        "bgmflag",
+        null
+      ]
+    }
+  ],
+  "endings": [],
+  "allNexts": [
+    {
+      "script": "001.始まりver1.07.ks",
+      "label": "*part_001",
+      "next": {
+        "storage": "001.始まりver1.07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "001.始まりver1.07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "001.始まりver1.07.ks",
+        "target": "*chapter0-0",
+        "type": 0
+      }
+    },
+    {
+      "script": "001.始まりver1.07.ks",
+      "label": "*chapter0-0",
+      "next": {
+        "storage": "001.始まりver1.07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "001.始まりver1.07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "002.ループver1.07.ks",
+        "target": "*part_002",
+        "type": 0
+      }
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*part_002",
+      "next": {
+        "storage": "002.ループver1.07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "002.ループver1.07.ks",
+        "target": "*chapter1-1",
+        "type": 0
+      }
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*chapter1-1",
+      "next": {
+        "storage": "002.ループver1.07.ks",
+        "target": "*part_002_sel1",
+        "type": 0
+      }
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*002_01_com",
+      "next": {
+        "storage": "002.ループver1.07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "002.ループver1.07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*part_003",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*part_003",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*chapter1-2",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*chapter1-2",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*part_003_sel1",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*part_003_sel1",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummyselect1",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01A",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01B",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*part_003_sel2",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*part_003_sel2",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummyselect3",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_02A",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_02B",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_02com",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_01_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01_jump",
+      "next": {
+        "eval": "f.sel03_flag == 1",
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_01B_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01_jump",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_01A_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01A_jump",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_01_jumpcom",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01B_jump",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*003_01_jumpcom",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*003_01_jumpcom",
+      "next": {
+        "storage": "003.決断ver1.07.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "003.決断ver1.07.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "004.父親との再会ver1.07.ks",
+        "target": "*part_004",
+        "type": 0
+      }
+    },
+    {
+      "script": "004.父親との再会ver1.07.ks",
+      "label": "*part_004",
+      "next": {
+        "storage": "004.父親との再会ver1.07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "004.父親との再会ver1.07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "004.父親との再会ver1.07.ks",
+        "target": "*chapter1-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "004.父親との再会ver1.07.ks",
+      "label": "*chapter1-3",
+      "next": {
+        "storage": "004.父親との再会ver1.07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "004.父親との再会ver1.07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*part_005",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*part_005",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*chapter1-4",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*chapter1-4",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*005_01_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*005_01_jump",
+      "next": {
+        "eval": "f.sel03_flag == 1",
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*005_01B_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*005_01_jump",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*005_01A_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*005_01A_jump",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*005_01_jumpcom",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*005_01B_jump",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*005_01_jumpcom",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*005_01_jumpcom",
+      "next": {
+        "storage": "005.蝶の行方はver1.07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "005.蝶の行方はver1.07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "006.開店に向けてver1.05.ks",
+        "target": "*part_006",
+        "type": 0
+      }
+    },
+    {
+      "script": "006.開店に向けてver1.05.ks",
+      "label": "*part_006",
+      "next": {
+        "storage": "006.開店に向けてver1.05.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "006.開店に向けてver1.05.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "006.開店に向けてver1.05.ks",
+        "target": "*chapter1-5",
+        "type": 0
+      }
+    },
+    {
+      "script": "006.開店に向けてver1.05.ks",
+      "label": "*chapter1-5",
+      "next": {
+        "storage": "006.開店に向けてver1.05.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "006.開店に向けてver1.05.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*part_007",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*part_007",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*chapter2-1",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*chapter2-1",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*chapter2-2",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*chapter2-2",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*part_007_sel1",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*part_007_sel1",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummyselect1",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_01A",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_01B",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_01C",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_01com",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*chapter2-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*chapter2-3",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy8",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy8",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*part_007_sel2",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*part_007_sel2",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummyselect3",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_02A",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy9",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy9",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy9",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_02B",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy10",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy10",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy10",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_02C",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy11",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy11",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy11",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_02D",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy12",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy12",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy12",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*007_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*007_02com",
+      "next": {
+        "storage": "007.練習中ver1.04.ks",
+        "target": "*dummy13",
+        "type": 0
+      }
+    },
+    {
+      "script": "007.練習中ver1.04.ks",
+      "label": "*dummy13",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*part_008",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*part_008",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*chapter2-4",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*chapter2-4",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*chapter2-5",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*chapter2-5",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*chapter2-6",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*chapter2-6",
+      "next": {
+        "storage": "008.ついに…ver1.04.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "008.ついに…ver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*part_009",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*part_009",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*chapter2-7",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*chapter2-7",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*chapter2-8",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*chapter2-8",
+      "next": {
+        "storage": "009.告知期間ver1.04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "009.告知期間ver1.04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*part_010",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*part_010",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-1",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*chapter3-1",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-2",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*chapter3-2",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*part_010_sel1",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*part_010_sel1",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummyselect1",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01A",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01B",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*chapter3-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*chapter3-3",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*010_01_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01_jump",
+      "next": {
+        "eval": "CheckBranchFlags(\"sel010 == 0\")",
+        "storage": "010.オープンver1.04.ks",
+        "target": "*010_01A_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01_jump",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*010_01B_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01_jump",
+      "next": {
+        "eval": "f.sel10_flag == 0",
+        "storage": "010.オープンver1.04.ks",
+        "target": "*010_01A_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01_jump",
+      "next": {
+        "eval": "f.sel10_flag == 1",
+        "storage": "010.オープンver1.04.ks",
+        "target": "*010_01B_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01A_jump",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*part_011",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*010_01B_jump",
+      "next": {
+        "storage": "010.オープンver1.04.ks",
+        "target": "*dummy8",
+        "type": 0
+      }
+    },
+    {
+      "script": "010.オープンver1.04.ks",
+      "label": "*dummy8",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*part_011",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*part_011",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-4",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-4",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-5",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-5",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-6",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-6",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-7",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-7",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-8",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-8",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*chapter3-9",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*chapter3-9",
+      "next": {
+        "storage": "011.トラウマ（他人の）ver1.04.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "011.トラウマ（他人の）ver1.04.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*part_012",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*part_012",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*chapter4-1",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*chapter4-1",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*chapter4-2",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*chapter4-2",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*chapter4-3",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*chapter4-3",
+      "next": {
+        "storage": "012.日常ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "012.日常ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*part_013",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*part_013",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-4",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-4",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-5",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-5",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-6",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-6",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*part_013_sel1",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*part_013_sel1",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummyselect1",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*013_01A",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-7_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-7_noz",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-8",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*013_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*013_01B",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-7_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-7_suz",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy8",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy8",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-8",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy8",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*013_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*013_01com",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*chapter4-8",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*chapter4-8",
+      "next": {
+        "storage": "013.テスト勉強ver1.03.ks",
+        "target": "*dummy9",
+        "type": 0
+      }
+    },
+    {
+      "script": "013.テスト勉強ver1.03.ks",
+      "label": "*dummy9",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_014",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*chapter4-9",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*chapter4-9",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*chapter4-10",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*chapter4-10",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_suzu_root",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_suzu_root",
+      "next": {
+        "eval": "CheckBranchFlags(\"suz == 1 && kan != 3 && nat != 3 && noz != 3 && mei != 3 && .checkAnyClear\")",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*com_part_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_suzu_root",
+      "next": {
+        "eval": "CheckBranchFlags(\"kan == 3\")",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*com_part_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_suzu_root",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014com1",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_suzu_root",
+      "next": {
+        "eval": "f.suz_flag == 1 && f.kan_flag != 3 && f.nat_flag != 3 && f.noz_flag != 3 && f.mei_flag != 3 && !(sf.clear_kan||sf.clear_nat||sf.clear_noz||sf.clear_mei)",
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*part_501",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_suzu_root",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014com1",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_014com1",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*014_kan_root",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_kan_root",
+      "next": {
+        "eval": "f.kan_flag == 3",
+        "storage": "100.栞那00（分岐ファイル）ver1.00.ks",
+        "target": "*part_100",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_kan_root",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014com2",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_014com2",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*014_chara_root",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "CheckBranchFlags(\"nat == 3\")",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*com_part_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "CheckBranchFlags(\"noz == 3\")",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*com_part_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "CheckBranchFlags(\"mei == 3\")",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*com_part_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*normal_end",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "f.nat_flag == 3",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "f.noz_flag == 3",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "eval": "f.mei_flag == 3",
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*part_014jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_root",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*normal_end",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*part_014jump",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*014_chara_jump",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_jump",
+      "next": {
+        "eval": "f.nat_flag == 3",
+        "storage": "201.ナツメ01（夜道）ver1.01.ks",
+        "target": "*part_201",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_jump",
+      "next": {
+        "eval": "f.noz_flag == 3",
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*part_301",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_jump",
+      "next": {
+        "eval": "f.mei_flag == 3",
+        "storage": "401.愛衣√01.ks",
+        "target": "*part_401",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*014_chara_jump",
+      "next": {
+        "type": 1
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*normal_end",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*com_part_suz",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*part_501",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*com_part_kan",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "100.栞那00（分岐ファイル）ver1.00.ks",
+        "target": "*part_100",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*com_part_nat",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy8",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy8",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy9",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy9",
+      "next": {
+        "storage": "201.ナツメ01（夜道）ver1.01.ks",
+        "target": "*part_201",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*com_part_noz",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy10",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy10",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy11",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy11",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*part_301",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*com_part_mei",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy12",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy12",
+      "next": {
+        "storage": "014.分岐ver1.02.ks",
+        "target": "*dummy13",
+        "type": 0
+      }
+    },
+    {
+      "script": "014.分岐ver1.02.ks",
+      "label": "*dummy13",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*part_401",
+        "type": 0
+      }
+    },
+    {
+      "script": "100.栞那00（分岐ファイル）ver1.00.ks",
+      "label": "*part_100",
+      "next": {
+        "storage": "100.栞那00（分岐ファイル）ver1.00.ks",
+        "target": "*chapter4-11_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "100.栞那00（分岐ファイル）ver1.00.ks",
+      "label": "*chapter4-11_kan",
+      "next": {
+        "storage": "100.栞那00（分岐ファイル）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "100.栞那00（分岐ファイル）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "101.栞那01（スマホと焼肉）ver1.02.ks",
+        "target": "*part_101",
+        "type": 0
+      }
+    },
+    {
+      "script": "101.栞那01（スマホと焼肉）ver1.02.ks",
+      "label": "*part_101",
+      "next": {
+        "storage": "101.栞那01（スマホと焼肉）ver1.02.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "101.栞那01（スマホと焼肉）ver1.02.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "101.栞那01（スマホと焼肉）ver1.02.ks",
+        "target": "*chapter5-1_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "101.栞那01（スマホと焼肉）ver1.02.ks",
+      "label": "*chapter5-1_kan",
+      "next": {
+        "storage": "101.栞那01（スマホと焼肉）ver1.02.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "101.栞那01（スマホと焼肉）ver1.02.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*part_102",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*part_102",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*chapter5-2_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*chapter5-2_kan",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*chapter5-3_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*chapter5-3_kan",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*chapter5-4_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*chapter5-4_kan",
+      "next": {
+        "storage": "102.栞那02（人助け）ver1.00.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "102.栞那02（人助け）ver1.00.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*part_103",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*part_103",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*chapter6-1_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*chapter6-1_kan",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*chapter6-2_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*chapter6-2_kan",
+      "next": {
+        "storage": "103.栞那03（体調の変化）ver1.03.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "103.栞那03（体調の変化）ver1.03.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "104.栞那04（イヴイヴデート）ver1.04.ks",
+        "target": "*part_104",
+        "type": 0
+      }
+    },
+    {
+      "script": "104.栞那04（イヴイヴデート）ver1.04.ks",
+      "label": "*part_104",
+      "next": {
+        "storage": "104.栞那04（イヴイヴデート）ver1.04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "104.栞那04（イヴイヴデート）ver1.04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "104.栞那04（イヴイヴデート）ver1.04.ks",
+        "target": "*chapter6-3_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "104.栞那04（イヴイヴデート）ver1.04.ks",
+      "label": "*chapter6-3_kan",
+      "next": {
+        "storage": "104.栞那04（イヴイヴデート）ver1.04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "104.栞那04（イヴイヴデート）ver1.04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*part_105",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*part_105",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*chapter6-4_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*chapter6-4_kan",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*chapter6-5_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*chapter6-5_kan",
+      "next": {
+        "storage": "105.栞那05（諦められない）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "105.栞那05（諦められない）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*part_106",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*part_106",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*chapter6-6_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*chapter6-6_kan",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*chapter6-7_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*chapter6-7_kan",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*chapter6-8_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*chapter6-8_kan",
+      "next": {
+        "storage": "106.栞那06（別れ）ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_107.栞那07（復活）ver1.03.ks",
+        "target": "*part_107",
+        "type": 0
+      }
+    },
+    {
+      "script": "106.栞那06（別れ）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "107.栞那07（復活）ver1.03.ks",
+        "target": "*part_107",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*part_107",
+      "next": {
+        "storage": "107.栞那07（復活）ver1.03.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "107.栞那07（復活）ver1.03.ks",
+        "target": "*chapter6-9_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*chapter6-9_kan",
+      "next": {
+        "storage": "107.栞那07（復活）ver1.03.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*dummy2",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_108.栞那08（同棲）ver1.00.ks",
+        "target": "*part_108",
+        "type": 0
+      }
+    },
+    {
+      "script": "107.栞那07（復活）ver1.03.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "108.栞那08（同棲）ver1.00.ks",
+        "target": "*part_108",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*part_108",
+      "next": {
+        "storage": "108.栞那08（同棲）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "108.栞那08（同棲）ver1.00.ks",
+        "target": "*chapter7-1_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*chapter7-1_kan",
+      "next": {
+        "storage": "108.栞那08（同棲）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "",
+        "target": "*chapter_kanH1_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*chapter_kanH1_after",
+      "next": {
+        "storage": "108.栞那08（同棲）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "108.栞那08（同棲）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "109.栞那09（２人での暮らし）ver1.00.ks",
+        "target": "*part_109",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*part_109",
+      "next": {
+        "storage": "109.栞那09（２人での暮らし）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "109.栞那09（２人での暮らし）ver1.00.ks",
+        "target": "*chapter7-2_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*chapter7-2_kan",
+      "next": {
+        "storage": "109.栞那09（２人での暮らし）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "",
+        "target": "*chapter_kanH3_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*chapter_kanH3_after",
+      "next": {
+        "storage": "109.栞那09（２人での暮らし）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*part_110",
+        "type": 0
+      }
+    },
+    {
+      "script": "109.栞那09（２人での暮らし）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*part_110",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*part_110",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*chapter7-3_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*chapter7-3_kan",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "",
+        "target": "*chapter_kanH4_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*110_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*110_01com",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*chapter_kanH4_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*chapter_kanH4_after",
+      "next": {
+        "storage": "110.栞那10（幼児退化）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_111.栞那11（父と息子）ver1.00.ks",
+        "target": "*part_111",
+        "type": 0
+      }
+    },
+    {
+      "script": "110.栞那10（幼児退化）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*part_111",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*part_111",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*chapter7-4_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter7-4_kan",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*chapter7-5_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter7-5_kan",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*chapter_kanH5_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter_kanH5_after",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*chapter_kanH5_after:2",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*chapter_kanH5_after:2",
+      "next": {
+        "storage": "111.栞那11（父と息子）ver1.00.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "111.栞那11（父と息子）ver1.00.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "112.栞那12（ed）ver1.00.ks",
+        "target": "*part_112",
+        "type": 0
+      }
+    },
+    {
+      "script": "112.栞那12（ed）ver1.00.ks",
+      "label": "*part_112",
+      "next": {
+        "storage": "112.栞那12（ed）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "112.栞那12（ed）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "112.栞那12（ed）ver1.00.ks",
+        "target": "*chapter8-1_kan",
+        "type": 0
+      }
+    },
+    {
+      "script": "112.栞那12（ed）ver1.00.ks",
+      "label": "*chapter8-1_kan",
+      "next": {
+        "storage": "112.栞那12（ed）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "112.栞那12（ed）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "201.ナツメ01（夜道）ver1.01.ks",
+      "label": "*part_201",
+      "next": {
+        "storage": "201.ナツメ01（夜道）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "201.ナツメ01（夜道）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "201.ナツメ01（夜道）ver1.01.ks",
+        "target": "*chapter5-1_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "201.ナツメ01（夜道）ver1.01.ks",
+      "label": "*chapter5-1_nat",
+      "next": {
+        "storage": "201.ナツメ01（夜道）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "201.ナツメ01（夜道）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "202.ナツメ02（屋台の相談）ver1.01.ks",
+        "target": "*part_202",
+        "type": 0
+      }
+    },
+    {
+      "script": "202.ナツメ02（屋台の相談）ver1.01.ks",
+      "label": "*part_202",
+      "next": {
+        "storage": "202.ナツメ02（屋台の相談）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "202.ナツメ02（屋台の相談）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "202.ナツメ02（屋台の相談）ver1.01.ks",
+        "target": "*chapter5-2_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "202.ナツメ02（屋台の相談）ver1.01.ks",
+      "label": "*chapter5-2_nat",
+      "next": {
+        "storage": "202.ナツメ02（屋台の相談）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "202.ナツメ02（屋台の相談）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "203.ナツメ03（チャイナ服）ver1.01.ks",
+        "target": "*part_203",
+        "type": 0
+      }
+    },
+    {
+      "script": "203.ナツメ03（チャイナ服）ver1.01.ks",
+      "label": "*part_203",
+      "next": {
+        "storage": "203.ナツメ03（チャイナ服）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "203.ナツメ03（チャイナ服）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "203.ナツメ03（チャイナ服）ver1.01.ks",
+        "target": "*chapter5-3_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "203.ナツメ03（チャイナ服）ver1.01.ks",
+      "label": "*chapter5-3_nat",
+      "next": {
+        "storage": "203.ナツメ03（チャイナ服）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "203.ナツメ03（チャイナ服）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*part_204",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*part_204",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*chapter5-4_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*chapter5-4_nat",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*chapter5-5_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*chapter5-5_nat",
+      "next": {
+        "storage": "204.ナツメ04（タコパ）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "204.ナツメ04（タコパ）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*part_205",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*part_205",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*chapter5-6_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*chapter5-6_nat",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*chapter5-7_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*chapter5-7_nat",
+      "next": {
+        "storage": "205.ナツメ05（クリスマス）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "205.ナツメ05（クリスマス）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*part_206",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*part_206",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*chapter6-1_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*chapter6-1_nat",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*chapter6-2_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*chapter6-2_nat",
+      "next": {
+        "storage": "206.ナツメ06（正月）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "206.ナツメ06（正月）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*part_207",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*part_207",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*chapter6-3_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*chapter6-3_nat",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*chapter6-4_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*chapter6-4_nat",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*chapter6-5_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*chapter6-5_nat",
+      "next": {
+        "storage": "207.ナツメ07（心変わり）ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*part_208",
+        "type": 0
+      }
+    },
+    {
+      "script": "207.ナツメ07（心変わり）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*part_208",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*part_208",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*chapter6-6_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*chapter6-6_nat",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*chapter6-7_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*chapter6-7_nat",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*chapter_natH1_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*chapter_natH1_after",
+      "next": {
+        "storage": "208.ナツメ08（初Ｈ）ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*part_209",
+        "type": 0
+      }
+    },
+    {
+      "script": "208.ナツメ08（初Ｈ）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*part_209",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*part_209",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*chapter7-1_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*chapter7-1_nat",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*chapter7-2_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*chapter7-2_nat",
+      "next": {
+        "storage": "209.ナツメ09（エロ特訓）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*part_210",
+        "type": 0
+      }
+    },
+    {
+      "script": "209.ナツメ09（エロ特訓）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*part_210",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*part_210",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*chapter7-3_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*chapter7-3_nat",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*chapter7-4_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*chapter7-4_nat",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*chapter_natH2_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*chapter_natH2_after",
+      "next": {
+        "storage": "210.ナツメ10（初デート）ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*part_211",
+        "type": 0
+      }
+    },
+    {
+      "script": "210.ナツメ10（初デート）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*part_211",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*part_211",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*chapter7-5_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*chapter7-5_nat",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*chapter7-6_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*chapter7-6_nat",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*chapter7-7_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*chapter7-7_nat",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*chapter7-8_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*chapter7-8_nat",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*chapter8-1_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*chapter8-1_nat",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "",
+        "target": "*211_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*211_01com",
+      "next": {
+        "storage": "211.ナツメ11（修行中）ver1.01.ks",
+        "target": "*dummy7",
+        "type": 0
+      }
+    },
+    {
+      "script": "211.ナツメ11（修行中）ver1.01.ks",
+      "label": "*dummy7",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*part_212",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*part_212",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*chapter8-2_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-2_nat",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*chapter8-3_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-3_nat",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*chapter8-4_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-4_nat",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*chapter8-4_nat:2",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*chapter8-4_nat:2",
+      "next": {
+        "storage": "212.ナツメ12（同窓会）ver1.00.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*part_213",
+        "type": 0
+      }
+    },
+    {
+      "script": "212.ナツメ12（同窓会）ver1.00.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*part_213",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*part_213",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*chapter9-1_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*chapter9-1_nat",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*chapter9-2_nat",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*chapter9-2_nat",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*chapter_natH4",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*chapter_natH4",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "",
+        "target": "*chapter_natH4_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*chapter_natH4_after",
+      "next": {
+        "storage": "213.ナツメ13（エピローグ）ver1.00.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "213.ナツメ13（エピローグ）ver1.00.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*part_301",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*chapter5-1_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*chapter5-1_noz",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*chapter5-2_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*chapter5-2_noz",
+      "next": {
+        "storage": "300.墨染希ルート001 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート001 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*part_302",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*part_302",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*chapter5-3_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*chapter5-3_noz",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*chapter5-4_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*chapter5-4_noz",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*chapter5-5_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*chapter5-5_noz",
+      "next": {
+        "storage": "300.墨染希ルート002 - ver3.0.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート002 - ver3.0.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*part_303",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*part_303",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*chapter5-6_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*chapter5-6_noz",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*chapter5-7_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*chapter5-7_noz",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*chapter5-8_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*chapter5-8_noz",
+      "next": {
+        "storage": "300.墨染希ルート003 - ver4.0.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート004 - ver4.0.ks",
+        "target": "*part_304",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート003 - ver4.0.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*part_304",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*part_304",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*chapter6-1_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*chapter6-1_noz",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "",
+        "target": "*304_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*304_01com",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*chapter_nozH1_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*chapter_nozH1_after",
+      "next": {
+        "storage": "300.墨染希ルート004 - ver4.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート005 - ver3.0.ks",
+        "target": "*part_305",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート004 - ver4.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*part_305",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*part_305",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*chapter6-2_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*chapter6-2_noz",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*chapter6-3_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*chapter6-3_noz",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*305_02com",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*305_02com",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*chapter_nozH2_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*chapter_nozH2_after",
+      "next": {
+        "storage": "300.墨染希ルート005 - ver3.0.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート005 - ver3.0.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*part_306",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*part_306",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*chapter7-1_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*chapter7-1_noz",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*chapter7-2_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*chapter7-2_noz",
+      "next": {
+        "storage": "300.墨染希ルート006 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート006 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*part_307",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*part_307",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*chapter7-3_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*chapter7-3_noz",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*chapter7-4_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*chapter7-4_noz",
+      "next": {
+        "storage": "300.墨染希ルート007 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_300.墨染希ルート008 - ver3.0.ks",
+        "target": "*part_308",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート007 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*part_308",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*part_308",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*chapter7-5_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*chapter7-5_noz",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*chapter7-6_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*chapter7-6_noz",
+      "next": {
+        "storage": "300.墨染希ルート008 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート008 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*part_309",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*part_309",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*chapter8-1_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*chapter8-1_noz",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*chapter8-2_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*chapter8-2_noz",
+      "next": {
+        "storage": "300.墨染希ルート009 - ver3.0.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート009 - ver3.0.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "300.墨染希ルート010 - ver3.0.ks",
+        "target": "*part_310",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*part_310",
+      "next": {
+        "storage": "300.墨染希ルート010 - ver3.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート010 - ver3.0.ks",
+        "target": "*chapter8-3_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*chapter8-3_noz",
+      "next": {
+        "storage": "300.墨染希ルート010 - ver3.0.ks",
+        "target": "*chapter8-3_noz:2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*chapter8-3_noz:2",
+      "next": {
+        "storage": "300.墨染希ルート010 - ver3.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート010 - ver3.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "300.墨染希ルート011 - ver4.0.ks",
+        "target": "*part_311",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート011 - ver4.0.ks",
+      "label": "*part_311",
+      "next": {
+        "storage": "300.墨染希ルート011 - ver4.0.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート011 - ver4.0.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "300.墨染希ルート011 - ver4.0.ks",
+        "target": "*chapter9-1_noz",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート011 - ver4.0.ks",
+      "label": "*chapter9-1_noz",
+      "next": {
+        "storage": "300.墨染希ルート011 - ver4.0.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "300.墨染希ルート011 - ver4.0.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*part_401",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*chapter5-1_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*chapter5-1_mei",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*chapter5-2_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*chapter5-2_mei",
+      "next": {
+        "storage": "401.愛衣√01.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "401.愛衣√01.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*part_402",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*part_402",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*chapter5-3_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*chapter5-3_mei",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*chapter5-4_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*chapter5-4_mei",
+      "next": {
+        "storage": "402.愛衣√02.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "402.愛衣√02.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*part_403",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*part_403",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*chapter6-1_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*chapter6-1_mei",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*chapter6-2_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*chapter6-2_mei",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*chapter6-3_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*chapter6-3_mei",
+      "next": {
+        "storage": "403.愛衣√03.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "403.愛衣√03.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*part_404",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*part_404",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*chapter6-4_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*chapter6-4_mei",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*chapter6-5_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*chapter6-5_mei",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*chapter6-6_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*chapter6-6_mei",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*chapter6-7_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*chapter6-7_mei",
+      "next": {
+        "storage": "404.愛衣√04.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "404.愛衣√04.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "405.愛衣√05.ks",
+        "target": "*part_405",
+        "type": 0
+      }
+    },
+    {
+      "script": "405.愛衣√05.ks",
+      "label": "*part_405",
+      "next": {
+        "storage": "405.愛衣√05.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "405.愛衣√05.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "405.愛衣√05.ks",
+        "target": "*chapter6-8_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "405.愛衣√05.ks",
+      "label": "*chapter6-8_mei",
+      "next": {
+        "storage": "405.愛衣√05.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "405.愛衣√05.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*part_406",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*part_406",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*chapter7-1_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*chapter7-1_mei",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*chapter7-2_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*chapter7-2_mei",
+      "next": {
+        "storage": "406.愛衣√06.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "406.愛衣√06.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*part_407",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*part_407",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*chapter7-3_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*chapter7-3_mei",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*chapter7-4_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*chapter7-4_mei",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*chapter7-5_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*chapter7-5_mei",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*chapter7-6_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*chapter7-6_mei",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*chapter7-7_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*chapter7-7_mei",
+      "next": {
+        "storage": "407.愛衣√07.ks",
+        "target": "*dummy6",
+        "type": 0
+      }
+    },
+    {
+      "script": "407.愛衣√07.ks",
+      "label": "*dummy6",
+      "next": {
+        "storage": "408.愛衣√08.ks",
+        "target": "*part_408",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*part_408",
+      "next": {
+        "storage": "408.愛衣√08.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "408.愛衣√08.ks",
+        "target": "*chapter7-8_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*chapter7-8_mei",
+      "next": {
+        "storage": "408.愛衣√08.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*dummy2",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_409.愛衣√09.ks",
+        "target": "*part_409",
+        "type": 0
+      }
+    },
+    {
+      "script": "408.愛衣√08.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*part_409",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*part_409",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*chapter8-1_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*chapter8-1_mei",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*chapter8-2_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*chapter8-2_mei",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*chapter_meiH2_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*chapter_meiH2_after",
+      "next": {
+        "storage": "409.愛衣√09.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_410.愛衣√10.ks",
+        "target": "*part_410",
+        "type": 0
+      }
+    },
+    {
+      "script": "409.愛衣√09.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*part_410",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*part_410",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*chapter8-3_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*chapter8-3_mei",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "",
+        "target": "*chapter_meiH3_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*chapter_meiH3_after",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*chapter8-4_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*chapter8-4_mei",
+      "next": {
+        "storage": "410.愛衣√10.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_411.愛衣√11.ks",
+        "target": "*part_411",
+        "type": 0
+      }
+    },
+    {
+      "script": "410.愛衣√10.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*part_411",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*part_411",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*chapter8-5_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*chapter8-5_mei",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*chapter8-6_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*chapter8-6_mei",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "",
+        "target": "*chapter_meiH4_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*chapter_meiH4_after",
+      "next": {
+        "storage": "411.愛衣√11.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "411.愛衣√11.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "412.愛衣√12.ks",
+        "target": "*part_412",
+        "type": 0
+      }
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*part_412",
+      "next": {
+        "storage": "412.愛衣√12.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "412.愛衣√12.ks",
+        "target": "*chapter9-1_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*chapter9-1_mei",
+      "next": {
+        "storage": "412.愛衣√12.ks",
+        "target": "*chapter9-1_mei:2",
+        "type": 0
+      }
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*chapter9-1_mei:2",
+      "next": {
+        "storage": "412.愛衣√12.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "412.愛衣√12.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "413.愛衣√13.ks",
+        "target": "*part_413",
+        "type": 0
+      }
+    },
+    {
+      "script": "413.愛衣√13.ks",
+      "label": "*part_413",
+      "next": {
+        "storage": "413.愛衣√13.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "413.愛衣√13.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "413.愛衣√13.ks",
+        "target": "*chapter9-2_mei",
+        "type": 0
+      }
+    },
+    {
+      "script": "413.愛衣√13.ks",
+      "label": "*chapter9-2_mei",
+      "next": {
+        "storage": "413.愛衣√13.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "413.愛衣√13.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*part_501",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*chapter4-10_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*chapter4-10_suz",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*chapter5-1_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*chapter5-1_suz",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*chapter5-2_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*chapter5-2_suz",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*chapter5-3_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*chapter5-3_suz",
+      "next": {
+        "storage": "501.涼音（好奇心）.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy4",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_502.涼音（進展）.ks",
+        "target": "*part_502",
+        "type": 0
+      }
+    },
+    {
+      "script": "501.涼音（好奇心）.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*part_502",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*part_502",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*chapter6-1_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*chapter6-1_suz",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*chapter6-2_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*chapter6-2_suz",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*chapter6-3_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*chapter6-3_suz",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "",
+        "target": "*chapter_suzH1_after",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*chapter_suzH1_after",
+      "next": {
+        "storage": "502.涼音（進展）.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy5",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_503.涼音（悩み）.ks",
+        "target": "*part_503",
+        "type": 0
+      }
+    },
+    {
+      "script": "502.涼音（進展）.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*part_503",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*part_503",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*chapter7-1_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*chapter7-1_suz",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*chapter7-2_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*chapter7-2_suz",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*chapter7-3_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*chapter7-3_suz",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "",
+        "target": "*503_01com",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*503_01com",
+      "next": {
+        "storage": "503.涼音（悩み）.ks",
+        "target": "*dummy5",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy5",
+      "next": {
+        "eval": "checkAdult()",
+        "storage": "x_504.涼音（恋人）.ks",
+        "target": "*part_504",
+        "type": 0
+      }
+    },
+    {
+      "script": "503.涼音（悩み）.ks",
+      "label": "*dummy5",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*part_504",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*part_504",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*chapter8-1_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*chapter8-1_suz",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*chapter8-2_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*chapter8-2_suz",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*chapter8-3_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*chapter8-3_suz",
+      "next": {
+        "storage": "504.涼音（恋人）.ks",
+        "target": "*dummy4",
+        "type": 0
+      }
+    },
+    {
+      "script": "504.涼音（恋人）.ks",
+      "label": "*dummy4",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*part_505",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*part_505",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*dummy1",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*dummy1",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*chapter9-1_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*chapter9-1_suz",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*dummy2",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*dummy2",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*chapter9-2_suz",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*chapter9-2_suz",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*chapter9-2_suz:2",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*chapter9-2_suz:2",
+      "next": {
+        "storage": "505.涼音（完成）.ks",
+        "target": "*dummy3",
+        "type": 0
+      }
+    },
+    {
+      "script": "505.涼音（完成）.ks",
+      "label": "*dummy3",
+      "next": {
+        "storage": "start.ks",
+        "target": "*gameend_title",
+        "type": 1
+      }
+    }
+  ]
+}

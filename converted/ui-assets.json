@@ -1,0 +1,159 @@
+{
+  "palette": {
+    "win": "#75493d",
+    "owin": "#423d75",
+    "hwin": "#ee6480",
+    "panelBg": "#2a1b17",
+    "creamText": "#fff6ee",
+    "accentPurple": "#7a53a3",
+    "accentRose": "#ee6480",
+    "chalkboardTeal": "#1d454c"
+  },
+  "assets": [
+    {
+      "name": "title-hero.jpg",
+      "path": "/common/ui/title-hero.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 17057
+    },
+    {
+      "name": "title-bg-2.jpg",
+      "path": "/common/ui/title-bg-2.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 15644
+    },
+    {
+      "name": "title-bg-kan.jpg",
+      "path": "/common/ui/title-bg-kan.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 14367
+    },
+    {
+      "name": "title-bg-nat.jpg",
+      "path": "/common/ui/title-bg-nat.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 13273
+    },
+    {
+      "name": "title-bg-noz.jpg",
+      "path": "/common/ui/title-bg-noz.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 12285
+    },
+    {
+      "name": "title-bg-mei.jpg",
+      "path": "/common/ui/title-bg-mei.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 12134
+    },
+    {
+      "name": "title-bg-4.jpg",
+      "path": "/common/ui/title-bg-4.jpg",
+      "size": [
+        432,
+        243
+      ],
+      "bytes": 17567
+    },
+    {
+      "name": "logo.png",
+      "path": "/common/logo.png",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 54371
+    },
+    {
+      "name": "title-start.png",
+      "path": "/common/ui/title-start.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 2132
+    },
+    {
+      "name": "title-load.png",
+      "path": "/common/ui/title-load.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 1913
+    },
+    {
+      "name": "title-flowchart.png",
+      "path": "/common/ui/title-flowchart.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 2135
+    },
+    {
+      "name": "title-extra.png",
+      "path": "/common/ui/title-extra.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 1954
+    },
+    {
+      "name": "title-system.png",
+      "path": "/common/ui/title-system.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 2041
+    },
+    {
+      "name": "title-exit.png",
+      "path": "/common/ui/title-exit.png",
+      "size": [
+        208,
+        33
+      ],
+      "bytes": 1920
+    },
+    {
+      "name": "title-lower-bg.jpg",
+      "path": "/common/ui/title-lower-bg.jpg",
+      "size": [
+        432,
+        268
+      ],
+      "bytes": 11478
+    },
+    {
+      "name": "choice-bar.png",
+      "path": "/common/ui/choice-bar.png",
+      "size": [
+        400,
+        44
+      ],
+      "bytes": 3371
+    }
+  ],
+  "totalBytes": 183642
+}

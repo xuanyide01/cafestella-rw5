@@ -1,0 +1,94 @@
+{
+  "limits": {
+    "maxPackageBytes": 25000000,
+    "maxEntries": 4100
+  },
+  "stop1Measured": {
+    "entries": 2956,
+    "rawBytes": 25993305,
+    "zipBytes": 21467743
+  },
+  "groups": {
+    "imagesTotal": {
+      "entries": 2483,
+      "rawBytes": 17479762,
+      "zipBytes": 17582578
+    },
+    "audioTotal": {
+      "entries": 2,
+      "rawBytes": 1454767,
+      "zipBytes": 1452122
+    },
+    "textFontOtherTotal": {
+      "entries": 471,
+      "rawBytes": 7058776,
+      "zipBytes": 2433197
+    }
+  },
+  "breakdown": [
+    {
+      "key": "images_static",
+      "label": "Images: BG / EV CG / SD (JPEG)",
+      "entries": 1729,
+      "rawBytes": 12420026,
+      "zipBytes": 12497993
+    },
+    {
+      "key": "images_portraits",
+      "label": "Images: Portrait Bodies (PNG)",
+      "entries": 121,
+      "rawBytes": 1455726,
+      "zipBytes": 1470779
+    },
+    {
+      "key": "images_faces",
+      "label": "Images: Portrait Expression Atlases (256x256 PNG)",
+      "entries": 140,
+      "rawBytes": 1890863,
+      "zipBytes": 1866214
+    },
+    {
+      "key": "images_ui",
+      "label": "Images: CafeStella UI Assets & App Icon",
+      "entries": 16,
+      "rawBytes": 183642,
+      "zipBytes": 183085
+    },
+    {
+      "key": "opening_frames",
+      "label": "Images: OP Video Frames (224x126 JPEG @ 5fps)",
+      "entries": 477,
+      "rawBytes": 1529505,
+      "zipBytes": 1564507
+    },
+    {
+      "key": "audio",
+      "label": "Audio: Title BGM + Menu/Directory BGM + OP Song (32k Opus)",
+      "entries": 2,
+      "rawBytes": 1454767,
+      "zipBytes": 1452122
+    },
+    {
+      "key": "story_chunks",
+      "label": "Text/Data: Story Chunks (<=24 KiB UTF-8 JSON)",
+      "entries": 463,
+      "rawBytes": 6133739,
+      "zipBytes": 1778604
+    },
+    {
+      "key": "text_other",
+      "label": "Text/Font/Meta: graph.js + gallery.txt + subset OTF",
+      "entries": 8,
+      "rawBytes": 925037,
+      "zipBytes": 654593
+    }
+  ],
+  "appCodeEstimate": {
+    "entries": 25,
+    "zipBytes": 120000
+  },
+  "headroomForDeepSeek": {
+    "remainingZipBytes": 3412257,
+    "remainingEntries": 1119
+  }
+}

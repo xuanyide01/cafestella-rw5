@@ -1,0 +1,44 @@
+{
+  "loadedScripts": 93,
+  "activeScripts": 74,
+  "nodes": 923,
+  "adultNodes": 522,
+  "afterStories": 5,
+  "texts": 53727,
+  "choiceOptions": 141,
+  "imageRequests": 5444,
+  "maxVisibleSprites": 5,
+  "openingNodes": [
+    "n8"
+  ],
+  "omittedEndingMovies": [
+    {
+      "scene": "n269",
+      "file": "ナツメEDムービー",
+      "order": 0
+    },
+    {
+      "scene": "n314",
+      "file": "希EDムービー",
+      "order": 0
+    },
+    {
+      "scene": "n379",
+      "file": "愛衣EDムービー",
+      "order": 0
+    },
+    {
+      "scene": "n399",
+      "file": "涼音EDムービー",
+      "order": 0
+    },
+    {
+      "scene": "n487",
+      "file": "栞那EDムービー",
+      "order": 0
+    }
+  ],
+  "chaptersCount": 189,
+  "warnings": [],
+  "warningCount": 0
+}

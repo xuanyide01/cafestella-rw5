@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "nodes": 923,
+  "storyChunks": 463,
+  "maxChunkBytes": 24575,
+  "imageMapCount": 5444,
+  "checkedImageFiles": 1990,
+  "opFrames": 477,
+  "audioTracks": 2,
+  "fontStringsVerified": 145957,
+  "zipBytes": 21452463,
+  "entries": 2954,
+  "headroomBytes": 3427537,
+  "headroomEntries": 1121
+}

@@ -1,0 +1,70 @@
+{
+  "result": "PASS",
+  "emulator": "Xiaomi Vela Watch 5 (432x514, 128 MB RAM)",
+  "webUrl": "http://127.0.0.1:43198",
+  "install": "already-installed",
+  "start": "running",
+  "screenshots": {
+    "01-title.png": 223375,
+    "02-config.png": 26780,
+    "02b-config-default.png": 25823,
+    "03-title-after-config.png": 223375,
+    "04-extra.png": 12145,
+    "05-op-movie.png": 70497,
+    "06-play-start.png": 11375,
+    "07-play-reading.png": 113003,
+    "08-reading-menu.png": 28789,
+    "09-after-chapter-skip.png": 11443,
+    "09b-play-portrait.png": 105689,
+    "10-back-to-title.png": 223375,
+    "11-after-quit.png": 2015,
+    "12-relaunched-title.png": 223375
+  },
+  "heapSamples": [
+    {
+      "stage": "title_boot",
+      "totalBytes": 130222076,
+      "usedBytes": 7987248,
+      "freeBytes": 122234828,
+      "maxUsedBytes": 8138744,
+      "largestFreeBytes": 122094248
+    },
+    {
+      "stage": "after_20_lines",
+      "totalBytes": 130222076,
+      "usedBytes": 11284000,
+      "freeBytes": 118938076,
+      "maxUsedBytes": 11402696,
+      "largestFreeBytes": 118580520
+    },
+    {
+      "stage": "back_to_title",
+      "totalBytes": 130222076,
+      "usedBytes": 12322072,
+      "freeBytes": 117900004,
+      "maxUsedBytes": 12656504,
+      "largestFreeBytes": 117524960
+    },
+    {
+      "stage": "after_reenter_cycle",
+      "totalBytes": 130222076,
+      "usedBytes": 12314920,
+      "freeBytes": 117907156,
+      "maxUsedBytes": 12656536,
+      "largestFreeBytes": 117524960
+    }
+  ],
+  "heapDeltaTitleToReenterBytes": 4327672,
+  "logChecks": {
+    "panic": false,
+    "jsError": false,
+    "appError": false,
+    "imageFailed": false,
+    "audioError": false,
+    "exitRequested": true,
+    "destroyedCount": 1,
+    "titleReadyCount": 2,
+    "audioPlayingEvents": 7
+  },
+  "physicalDeviceTested": false
+}

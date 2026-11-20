@@ -1,0 +1,11 @@
+{
+  "font": "CafeStellaWatchText",
+  "sourceArchive": "data.xp3#31 (font/sourcehansanssc-regular.otf)",
+  "desubroutinize": true,
+  "hinting": false,
+  "codepoints": 3678,
+  "glyphs": 3680,
+  "missingChars": [],
+  "fontBytes": 723696,
+  "path": "/common/cafestella-text.otf"
+}
