@@ -3,9 +3,13 @@ const EMPTY_SPRITES = [];
 
 function expandSprite(s, i) {
   if (!Array.isArray(s)) {
+    const op = s.opacity == null ? 1 : s.opacity;
+    const faceKey = s.patch
+      ? (s.patchLeft || 0) + ',' + (s.patchTop || 0) + ',' + (s.patchImageLeft || 0) + ',' + (s.patchImageTop || 0)
+      : '';
     return Object.assign({}, s, {
-      id: s.id || (s.src + (s.patch || '') + s.left + ':' + i),
-      opacity: s.opacity == null ? 1 : s.opacity,
+      id: s.id || (s.src + (s.patch || '') + s.left + ':' + faceKey + ':' + op + ':' + i),
+      opacity: op,
     });
   }
   const src = s[0];
@@ -13,8 +17,9 @@ function expandSprite(s, i) {
   const left = s[2];
   const opacity = s[3] == null ? 1 : s[3];
   const patch = s[4] || '';
+  const faceKey = patch ? s[7] + ',' + s[8] + ',' + s[11] + ',' + s[12] : '';
   const out = {
-    id: src + patch + left + ':' + i,
+    id: src + patch + left + ':' + faceKey + ':' + opacity + ':' + i,
     src,
     width,
     height: 243,

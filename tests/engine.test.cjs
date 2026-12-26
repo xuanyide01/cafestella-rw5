@@ -147,12 +147,37 @@ test('choice flags survive checkpoint, restore, and previous', () => {
   assert.equal(e.locate(graph, s).type, 'choice');
 });
 
-test('chapter previews never create completion flags', () => {
+test('preview mode never creates completion flags while skipChapter clears unlock normally', () => {
   const s = e.create(graph);
-  s.progression = 'chapter';
-  const last = Object.entries(graph.nodes).find(([, n]) => n.complete.includes('kanna'))[0];
-  s.node = last;
-  s.index = graph.nodes[last].count;
+  s.progression = 'preview';
+  const kannaLast = Object.entries(graph.nodes).find(([, n]) => n.complete.includes('kanna'))[0];
+  s.node = kannaLast;
+  s.index = graph.nodes[kannaLast].count;
   e.locate(graph, s);
   assert.equal(s.progress.kanna, undefined);
+
+  const afterLast = Object.entries(graph.nodes).find(([, n]) => n.complete.includes('kanna_after'))[0];
+  s.node = afterLast;
+  s.index = graph.nodes[afterLast].count;
+  e.locate(graph, s);
+  assert.equal(s.progress.kanna_after, undefined);
+
+  for (const heroine of ['kanna', 'natsume', 'nozomi', 'mei', 'suzune']) {
+    const chs = graph.chapters.filter((c) => c.route === heroine);
+    const startNode = chs[chs.length - 1].node;
+    for (const mode of ['story', 'chapter']) {
+      const r = e.create(graph);
+      r.node = startNode;
+      r.progression = mode;
+      for (let i = 0; i < 50; i++) {
+        const p = e.locate(graph, r);
+        if (p.type === 'end') break;
+        if (p.type === 'op') e.advance(graph, r);
+        else if (p.type === 'choice') e.choose(graph, r, 0);
+        else e.skipChapter(graph, r);
+      }
+      assert.equal(e.locate(graph, r).type, 'end');
+      assert.equal(r.progress[heroine], true, `Expected ${heroine} clear in mode=${mode}`);
+    }
+  }
 });

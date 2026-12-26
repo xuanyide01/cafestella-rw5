@@ -219,9 +219,11 @@ export function makeTitleMusic(audio, changed) {
     playOpening(offset) {
       stop();
       if (!audio || destroyed) return;
+      const ms = Math.max(0, offset || 0);
+      if (ms >= TRACKS.opening.contentMs - 600) return;
       failed = false;
       wantedTrack = 'opening';
-      playTrack('opening', Math.max(0, offset || 0) / 1000, 0);
+      playTrack('opening', ms / 1000, 0);
     },
     stop,
     retry() {

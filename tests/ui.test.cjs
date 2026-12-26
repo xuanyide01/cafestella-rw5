@@ -12,6 +12,7 @@ function make(options = {}) {
   let serial = 0;
   let time = 0;
   const plays = [];
+  let stops = 0;
   const waiting = [];
   const box = {
     console: { log() {}, error() {} },
@@ -37,6 +38,7 @@ function make(options = {}) {
     prompt: { showToast() {} },
     audio: {
       stop() {
+        stops++;
         this.onstop?.();
       },
       play() {
@@ -86,6 +88,7 @@ function make(options = {}) {
     map,
     timers,
     plays,
+    getStops: () => stops,
     getExited: () => exited,
     replySettings(soundEnabled) {
       const o = waiting.shift();
@@ -143,8 +146,15 @@ test('directory route changes and back use distinct native list keys', () => {
   p.onDestroy();
 });
 
-test('after stories (5 H-epilogues) are gated by heroine clear and jump straight in', () => {
-  const { p } = make();
+test('after stories (5 H-epilogues) unlock via skip-clear from directory and support instant preview without affecting saves', () => {
+  const { p, map } = make();
+  // Seed an existing save slot to verify preview mode never touches save data
+  p.startNew();
+  const savedBefore = 'cafestella_rw5_slot_v1_1';
+  map.set(savedBefore, JSON.stringify({ version: 1, state: { format: 1, node: 'n0', index: 1, flag: {}, progress: {}, progression: 'chapter' }, savedAt: 1 }));
+  p.toTitle();
+
+  // Confirm all after-stories start locked
   p.openDirectory();
   p.nextDirectoryPage();
   const routeIndex = p.directoryRows.findIndex((x) => x.route === 'after');
@@ -156,14 +166,102 @@ test('after stories (5 H-epilogues) are gated by heroine clear and jump straight
   const mode = p.mode;
   p.pickDirectory(0);
   assert.equal(p.mode, mode);
-  p._progress.kanna = true;
-  p._directoryPage = 0;
-  p.refreshDirectory();
+
+  // Enable 立即体验 and verify all 5 locked after-stories can be read without changing saves or progress
+  p.togglePreviewUnlock();
+  assert.equal(p.previewUnlock, true);
+  assert.ok(p.directoryRows.every((x) => x.title.indexOf('体验 · ') === 0));
+  const slotSnapshot = map.get(savedBefore);
+  p.pickDirectory(0); // 栞那后日谈 in preview mode
+  assert.equal(p.mode, 'play');
+  assert.equal(p.session.progression, 'preview');
+  assert.equal(p.isPreviewMode, true);
+  assert.ok(p.fullText.length > 0);
+  // Attempting to save in preview mode must be blocked
+  p.showMenu();
+  p.saveGame();
+  assert.equal(p.mode, 'menu');
+  assert.equal(map.get(savedBefore), slotSnapshot);
+  // Skipping to end in preview mode must NOT unlock kanna or kanna_after
+  for (let i = 0; i < 30 && p.mode !== 'end'; i++) {
+    if (p.mode === 'choice') {
+      p.pick(0);
+    } else {
+      p.showMenu();
+      p.goNextChapter();
+    }
+  }
+  assert.equal(p.mode, 'end');
+  assert.equal(p.endingSubtitle, '立即体验未修改存档与通关进度');
+  assert.equal(p._progress.kanna, undefined);
+  assert.equal(p._progress.kanna_after, undefined);
+  assert.equal(map.get('cafestella_rw5_progress_v1'), undefined);
+  assert.equal(map.get(savedBefore), slotSnapshot);
+
+  // Toggle 立即体验 off -> locked again
+  p.toTitle();
+  p.openDirectory();
+  p.nextDirectoryPage();
+  p.pickDirectory(p.directoryRows.findIndex((x) => x.route === 'after'));
+  p.togglePreviewUnlock();
+  assert.equal(p.previewUnlock, false);
+  assert.ok(p.directoryRows.every((x) => x.title.indexOf('未解锁 · ') === 0));
+
+  // Jump into Kanna's last chapter from Flowchart and skip to ending -> MUST unlock after-story & Title CG
+  p.backDirectory();
+  p.pickDirectory(1); // 明月 栞那
+  while (p._directoryPage < 10) {
+    const prev = p._directoryPage;
+    p.nextDirectoryPage();
+    if (p._directoryPage === prev) break;
+  }
+  p.pickDirectory(p.directoryRows.length - 1);
+  assert.equal(p.session.progression, 'story');
+  assert.equal(p.isPreviewMode, false);
+  for (let i = 0; i < 30 && p.mode !== 'end'; i++) {
+    p.showMenu();
+    p.goNextChapter();
+  }
+  assert.equal(p.mode, 'end');
+  assert.equal(p._progress.kanna, true);
+  assert.equal(p.titleHeroSrc, '/common/ui/title-bg-kan.jpg');
+  assert.equal(JSON.parse(map.get('cafestella_rw5_progress_v1')).kanna, true);
+
+  // Loading a legacy progression='chapter' save slot upgrades it to 'story'
+  p.toTitle();
+  p.loadGame();
+  p.selectSlot(0);
+  assert.equal(p.session.progression, 'story');
+  assert.equal(p.session.progress.kanna, true);
+
+  // Skipping another heroine route (Natsume) preserves prior kanna clear monotonically
+  p.toTitle();
+  p.openDirectory();
+  p.pickDirectory(2); // 四季 夏目
+  while (p._directoryPage < 15) {
+    const prev = p._directoryPage;
+    p.nextDirectoryPage();
+    if (p._directoryPage === prev) break;
+  }
+  p.pickDirectory(p.directoryRows.length - 1);
+  for (let i = 0; i < 30 && p.mode !== 'end'; i++) {
+    p.showMenu();
+    p.goNextChapter();
+  }
+  assert.equal(p._progress.kanna, true);
+  assert.equal(p._progress.natsume, true);
+
+  // Unlocked Kanna after-story opens directly in normal story mode (not preview)
+  p.toTitle();
+  p.openDirectory();
+  p.nextDirectoryPage();
+  p.pickDirectory(p.directoryRows.findIndex((x) => x.route === 'after'));
   const unlocked = p.directoryRows.findIndex((x) => x.title === '栞那后日谈');
   assert.ok(unlocked >= 0);
   p.pickDirectory(unlocked);
   assert.equal(p.mode, 'play');
-  assert.equal(p.session.progression, 'chapter');
+  assert.equal(p.session.progression, 'story');
+  assert.equal(p.isPreviewMode, false);
   assert.ok(p.fullText.length > 0);
   p.onDestroy();
 });
@@ -308,23 +406,130 @@ test('title CGs unlock only after clearing corresponding route and first clear a
   p.onDestroy();
 });
 
-test('title and all menu/directory/gallery/config screens unify on title-bgm continuously', () => {
-  const { p, plays } = make();
+test('title BGM plays only on title and direct level-2 menus, never in game menus or gallery', () => {
+  const { p, plays, getStops } = make();
   assert.deepEqual(plays, ['/common/title-bgm.opus']);
   p.openDirectory();
   assert.equal(plays.length, 1); // stays on title-bgm without restarting
+  p.toTitle();
   p.openExtra();
   assert.equal(plays.length, 1);
+  // Entering gallery (level 3) stops title BGM
+  p.openGallery();
+  assert.ok(getStops() >= 1);
+  assert.equal(plays.length, 1);
+  p.viewCg(0);
+  assert.equal(plays.length, 1);
+  p.toTitle();
+  assert.equal(plays.length, 2);
   p.openConfig();
-  assert.equal(plays.length, 1);
+  assert.equal(plays.length, 2);
+  // Direct Load slots from Title stays on title BGM
   p.toTitle();
-  assert.equal(plays.length, 1);
+  p.continueGame();
+  assert.equal(plays.length, 2);
+  p.closeSlots();
+  assert.equal(plays.length, 2);
+
+  // Entering game via startNew stops title BGM; in-game menu / save / load / overwrite stay silent
+  const stopsBeforePlay = getStops();
   p.startNew();
+  assert.ok(getStops() > stopsBeforePlay);
+  assert.equal(plays.length, 2);
   p.showMenu();
-  assert.equal(plays.at(-1), '/common/title-bgm.opus');
+  assert.equal(plays.length, 2);
+  p.saveGame();
+  assert.equal(plays.length, 2);
+  p.selectSlot(0); // save slot 0
+  p.saveGame();
+  p.selectSlot(0); // overwrite confirm
+  assert.equal(p.mode, 'overwrite');
+  assert.equal(plays.length, 2);
+  p.cancelOverwrite();
+  p.closeSlots();
+  p.loadGame();
+  assert.equal(plays.length, 2);
+  p.closeSlots();
   p.toTitle();
+  assert.equal(plays.length, 3);
   assert.equal(plays.at(-1), '/common/title-bgm.opus');
+
+  // Entering game via directory or loading from Title stops title BGM immediately
+  p.openDirectory();
+  p.pickDirectory(0); // common route
+  p.pickDirectory(0); // first chapter
+  assert.equal(p.mode, 'play');
+  assert.equal(plays.length, 3);
+  p.toTitle();
+  assert.equal(plays.length, 4);
+  p.continueGame();
+  p.selectSlot(0);
+  assert.equal(p.mode, 'play');
+  assert.equal(plays.length, 4);
+
+  // OP resume past pre-EOF cutoff (92.4s) must not invoke audio.play()
+  p.toTitle();
+  p.openExtra();
+  const playsBeforeOp = plays.length;
+  p._music.playOpening(92500);
+  assert.equal(plays.length, playsBeforeOp);
   p.onDestroy();
+});
+
+test('alignment fixes: face-atlas keys, no duplicate same-char portraits, clean titles, and ending CG', () => {
+  const ux = fs.readFileSync(path.join(root, 'src/pages/index/index.ux'), 'utf8');
+  const tmpl = ux.split('<script>')[0];
+  assert.ok(tmpl.includes("mode === 'title' || mode === 'end'"), 'Ending screen must display top CG');
+
+  const codecBox = {};
+  vm.runInNewContext(
+    fs.readFileSync(path.join(root, 'src/common/chunk-codec.js'), 'utf8').replace(/export /g, '') +
+      ';globalThis.decodeChunk=decodeChunk;',
+    codecBox,
+  );
+  const f1 = codecBox.decodeChunk([
+    { b: '/bg.jpg', p: [['/body.png', 160, 136, null, '/face.png', 40, 40, 180, 30, 256, 256, 0, 0]], t: 'a' },
+    { p: [['/body.png', 160, 136, null, '/face.png', 40, 40, 180, 30, 256, 256, -42, 0]], t: 'b' },
+  ]);
+  assert.notEqual(f1[0].art.sprites[0].id, f1[1].art.sprites[0].id, 'Different face atlas crop must produce distinct id');
+
+  const graph = JSON.parse(
+    fs.readFileSync(path.join(root, 'src/common/graph.js'), 'utf8').replace('export const graph=', '').replace(/;\s*$/, ''),
+  );
+  for (const ch of graph.chapters) {
+    assert.equal(/·\s*$/.test(ch.title), false, 'Dangling chapter title: ' + ch.title);
+  }
+  for (const [nid, n] of Object.entries(graph.nodes)) {
+    assert.equal(/[\u3040-\u30ff]/.test(n.title || ''), false, `Untranslated node title in ${nid}: ${n.title}`);
+  }
+
+  const storyRoot = path.join(root, 'src/common/story');
+  const imgMap = JSON.parse(fs.readFileSync(path.join(root, 'converted/image-map.json'), 'utf8'));
+  const fileBySrc = new Map();
+  for (const v of Object.values(imgMap)) {
+    if (v.portrait && v.original && v.original.file) fileBySrc.set(v.src, v.original.file);
+  }
+  for (const dir of fs.readdirSync(storyRoot)) {
+    const dp = path.join(storyRoot, dir);
+    if (!fs.statSync(dp).isDirectory()) continue;
+    for (const fn of fs.readdirSync(dp)) {
+      if (!fn.endsWith('.txt')) continue;
+      const frames = codecBox.decodeChunk(JSON.parse(fs.readFileSync(path.join(dp, fn), 'utf8')));
+      for (const fr of frames) {
+        if (!fr || fr.kind === 'op') continue;
+        const sps = fr.art.sprites || [];
+        for (let i = 0; i < sps.length; i++) {
+          for (let j = i + 1; j < sps.length; j++) {
+            const c1 = fileBySrc.get(sps[i].src);
+            const c2 = fileBySrc.get(sps[j].src);
+            if (c1 && c1 === c2) {
+              assert.ok(Math.abs(sps[i].left - sps[j].left) > 20, `Duplicate overlapping portrait ${c1} in ${dir}/${fn}`);
+            }
+          }
+        }
+      }
+    }
+  }
 });
 
 test('mute stops playback and unmute resumes title track; startup waits for settings', () => {

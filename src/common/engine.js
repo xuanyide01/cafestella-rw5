@@ -90,7 +90,7 @@ function locate(graph, state) {
       }
       throw Error('剧情块下标错误');
     }
-    if (state.progression !== 'chapter' && n.complete) {
+    if (state.progression !== 'preview' && n.complete) {
       for (let i = 0; i < n.complete.length; i++) state.progress[n.complete[i]] = true;
     }
     if (n.choices && n.choices.length) return { type: 'choice', items: n.choices };

@@ -75,6 +75,19 @@ def main():
                 stage_x = float(s["x"]) if "x" in s else float(XPOS_FALLBACK.get(s.get("position"), 0))
                 raw_sprites.append((s, im, w, stage_x))
 
+            # Deduplicate overlapping same-character stand layers (keep top-most active expression)
+            deduped_sprites = []
+            for item in raw_sprites:
+                char_file = (item[1].get("original") or {}).get("file")
+                sx = item[3]
+                if char_file:
+                    deduped_sprites = [
+                        prev for prev in deduped_sprites
+                        if not ((prev[1].get("original") or {}).get("file") == char_file and abs(prev[3] - sx) <= 20.0)
+                    ]
+                deduped_sprites.append(item)
+            raw_sprites = deduped_sprites
+
             # Balanced watch-screen horizontal layout: compress wide PC multi-portrait spacing so outer characters stay inside 432px
             # Slightly widen 3-character spacing so trio scenes breathe more naturally while keeping outer faces inside watch bounds
             stage_denom = 2600.0 / 1.28 if len(raw_sprites) == 3 else 2600.0
@@ -172,9 +185,11 @@ def main():
 
     lean_nodes = {}
     for nid, n in graph["nodes"].items():
+        title = "结局" if n["title"] == "エンディング" else n["title"]
+        chapter = "结局" if n["chapter"] == "エンディング" else n["chapter"]
         ln = {
-            "title": n["title"],
-            "chapter": n["chapter"],
+            "title": title,
+            "chapter": chapter,
             "count": n["count"],
         }
         if n.get("adult"):
@@ -194,9 +209,16 @@ def main():
             ln["chunks"] = n["chunks"]
         lean_nodes[nid] = ln
 
+    BRANCH_CHAPTER_TITLES = {
+        "n170": "CHAPTER 4 · 栞那分歧",
+        "n168": "CHAPTER 4 · 凉音分歧",
+        "n175": "CHAPTER 4 · 希分歧",
+        "n178": "CHAPTER 4 · 爱衣分歧",
+        "n172": "CHAPTER 4 · 夏目分歧",
+    }
     lean_chapters = []
     for ch in graph.get("chapters", []):
-        lc = {"node": ch["node"], "title": ch["title"], "route": ch["route"]}
+        lc = {"node": ch["node"], "title": BRANCH_CHAPTER_TITLES.get(ch["node"], ch["title"]), "route": ch["route"]}
         if ch.get("adult"):
             lc["adult"] = True
         lean_chapters.append(lc)

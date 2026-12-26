@@ -1,7 +1,7 @@
 <template>
   <div class="page" onswipe="swipe">
     <!-- Title hero background (switches automatically on route clear or manually in Config) -->
-    <div if="{{mode === 'title'}}" class="title-art">
+    <div if="{{mode === 'title' || mode === 'end'}}" class="title-art">
       <image class="title-background" src="{{titleHeroSrc}}" onerror="backgroundError"></image>
     </div>
 
@@ -17,7 +17,7 @@
     </div>
 
     <!-- Title screen controls: decorative parchment lower backdrop + 6 left-aligned original English pill buttons -->
-    <div if="{{mode === 'title'}}" class="title-divider"></div>
+    <div if="{{mode === 'title' || mode === 'end'}}" class="title-divider"></div>
     <image if="{{mode === 'title'}}" class="title-lower-bg" src="/common/ui/title-lower-bg.jpg"></image>
     <div if="{{mode === 'title'}}" class="title-panel">
       <div class="title-btn-wrap" onclick="startNew">
@@ -75,7 +75,7 @@
     <!-- Reading menu -->
     <div if="{{mode === 'menu'}}" class="overlay">
       <text class="menu-title">阅读菜单</text>
-      <text class="menu-action reading-action" onclick="saveGame">保存进度</text>
+      <text class="menu-action reading-action" style="color: {{isPreviewMode ? '#9d8c82' : '#563931'}};" onclick="saveGame">保存进度</text>
       <text class="menu-action reading-action" onclick="loadGame">读取进度</text>
       <text class="menu-action reading-action" style="color: {{hasNextChapter ? '#563931' : '#9d8c82'}};" onclick="goNextChapter">下一章 ›</text>
       <text class="menu-action reading-action" onclick="toggleAuto">{{autoLabel}}</text>
@@ -149,7 +149,7 @@
     <!-- Ending & Error panels -->
     <div if="{{mode === 'end'}}" class="end-panel">
       <text class="game-title">{{endingLabel}}</text>
-      <text class="subtitle">可返回标题继续其他路线或后日谈</text>
+      <text class="subtitle">{{endingSubtitle}}</text>
       <text class="action" onclick="toTitle">返回标题</text>
     </div>
     <div if="{{mode === 'error'}}" class="overlay">
@@ -179,7 +179,10 @@
 
     <!-- Route / Chapter Directory -->
     <div if="{{mode === 'directory'}}" class="full-panel">
-      <text class="panel-title">{{directoryTitle}}</text>
+      <div class="directory-header">
+        <text class="panel-title directory-title-text">{{directoryTitle}}</text>
+        <text class="preview-btn" style="background-color: {{previewUnlock ? '#ee6480' : '#fae1ea'}}; color: {{previewUnlock ? '#ffffff' : '#8f2d56'}};" onclick="togglePreviewUnlock">{{previewUnlock ? '立即体验：开' : '立即体验'}}</text>
+      </div>
       <text class="panel-subtitle">{{directoryPageLabel}}</text>
       <div class="directory-list">
         <text for="{{directoryRows}}" tid="id" class="directory-card" style="font-family:{{$item.font}};color:{{$item.locked ? '#9d8c82' : ($item.adult ? '#b83b5e' : '#563931')}};" onclick="pickDirectory($idx)">{{$item.title}}</text>
@@ -295,6 +298,9 @@ export default {
     overwriteTitle: '',
     overwriteDetail: '',
     endingLabel: '阅读完毕',
+    endingSubtitle: '可返回标题继续其他路线或后日谈',
+    previewUnlock: false,
+    isPreviewMode: false,
     galleryPage: 0,
     galleryPageLabel: '',
     galleryTop: [],
@@ -529,35 +535,34 @@ export default {
   },
 
   syncProgress() {
-    if (this.session.progression === 'chapter') return;
-    const p = this.session.progress;
-    const cur = this._progress;
+    if (!this.session || this.session.progression === 'preview') return;
+    const p = this.session.progress || {};
+    const cur = this._progress || {};
     let changed = false;
     let newlyCleared = '';
+    const nextProgress = Object.assign({}, cur);
     for (let i = 0; i < CLEAR_ROUTE_KEYS.length; i++) {
       const k = CLEAR_ROUTE_KEYS[i];
-      if (!!p[k] !== !!cur[k]) {
+      if (p[k] && !cur[k]) {
         changed = true;
-        if (p[k] && !cur[k]) newlyCleared = k;
+        newlyCleared = k;
+        nextProgress[k] = true;
       }
     }
-    if (!changed) {
-      for (const k in p) {
-        if (k !== 'lastCleared' && !!p[k] !== !!cur[k]) {
-          changed = true;
-          break;
-        }
+    for (const k in p) {
+      if (k !== 'lastCleared' && p[k] && !cur[k]) {
+        changed = true;
+        nextProgress[k] = true;
       }
     }
     if (!changed) return;
-    const nextProgress = Object.assign({}, p);
     if (newlyCleared) {
       nextProgress.lastCleared = newlyCleared;
     } else if (cur.lastCleared && !nextProgress.lastCleared) {
       nextProgress.lastCleared = cur.lastCleared;
     }
     this._progress = nextProgress;
-    if (nextProgress.lastCleared) this.session.progress.lastCleared = nextProgress.lastCleared;
+    this.session.progress = Object.assign({}, nextProgress);
     this._progressDirty = true;
     if (newlyCleared && this.titleBgMode !== 'auto') {
       this.titleBgMode = 'auto';
@@ -566,6 +571,9 @@ export default {
     this.refreshTitleBg();
     this.refreshSettings();
     this.writeProgress();
+    if (newlyCleared && HEROINE[newlyCleared]) {
+      this.toast(HEROINE[newlyCleared] + '后日谈与标题背景已解锁');
+    }
   },
 
   writeProgress() {
@@ -595,6 +603,7 @@ export default {
     this.clearSlotCache();
     this.session = create(graph, this._progress);
     this.session.progression = 'story';
+    this.isPreviewMode = false;
     this.cachedFile = '';
     this.frames = [];
     this._lastSprites = null;
@@ -603,6 +612,7 @@ export default {
 
   renderFrame() {
     this.clearTyping();
+    this.isPreviewMode = !!(this.session && this.session.progression === 'preview');
     let location;
     try {
       location = locate(graph, this.session);
@@ -628,7 +638,8 @@ export default {
       this.loading = false;
       this.mode = 'end';
       this.syncMusic();
-      this.endingLabel = (this.chapterLabel || '故事') + ' · 阅读完毕';
+      this.endingLabel = (this.chapterLabel || '故事') + (this.isPreviewMode ? ' · 体验完毕' : ' · 阅读完毕');
+      this.endingSubtitle = this.isPreviewMode ? '立即体验未修改存档与通关进度' : '可返回标题继续其他路线或后日谈';
       this.clearPlayStage();
       return;
     }
@@ -681,7 +692,13 @@ export default {
       } else {
         this.portraits = nextSprites[0].id
           ? nextSprites
-          : nextSprites.map((s, i) => Object.assign({}, s, { id: s.src + (s.patch || '') + s.left + ':' + i }));
+          : nextSprites.map((s, i) => {
+              const op = s.opacity == null ? 1 : s.opacity;
+              const faceKey = s.patch
+                ? (s.patchLeft || 0) + ',' + (s.patchTop || 0) + ',' + (s.patchImageLeft || 0) + ',' + (s.patchImageTop || 0)
+                : '';
+              return Object.assign({}, s, { id: s.src + (s.patch || '') + s.left + ':' + faceKey + ':' + op + ':' + i });
+            });
       }
       this._lastSprites = nextSprites;
     }
@@ -836,6 +853,10 @@ export default {
     this.openSlots('load');
   },
   saveGame() {
+    if (this.session && this.session.progression === 'preview') {
+      this.toast('立即体验模式不保存进度');
+      return;
+    }
     this.openSlots('save');
   },
   loadGame() {
@@ -844,6 +865,10 @@ export default {
 
   openSlots(role) {
     if (this.loading || this.storageBusy) return;
+    if (role === 'save' && this.session && this.session.progression === 'preview') {
+      this.toast('立即体验模式不保存进度');
+      return;
+    }
     this.clearTyping();
     this._slotRole = role;
     this._slotsReturnMode = this.mode === 'menu' ? this.resumeMode || 'play' : this.mode;
@@ -935,11 +960,14 @@ export default {
       }
       try {
         this.session = restore(graph, saved.state);
-        if (this.session.progression !== 'chapter') {
+        if (this.session.progression === 'chapter') this.session.progression = 'story';
+        this.isPreviewMode = this.session.progression === 'preview';
+        if (this.session.progression !== 'preview') {
           this.session.progress = Object.assign({}, this.session.progress, this._progress);
         }
         this.clearSlotCache();
         this.clearGalleryCache();
+        this._music.stop();
         this.cachedFile = '';
         this.frames = [];
         this._lastSprites = null;
@@ -1210,6 +1238,7 @@ export default {
     this.clearPlayStage();
     this.clearGalleryCache();
     this.clearSlotCache();
+    this.isPreviewMode = false;
     this.mode = 'title';
     this.syncMusic();
     this.refreshTitleBg();
@@ -1222,9 +1251,13 @@ export default {
       this._music.update('');
       return;
     }
-    if (
-      ['title', 'directory', 'gallery', 'cg', 'extra', 'config', 'menu', 'slots', 'overwrite'].indexOf(this.mode) >= 0
-    ) {
+    const isTitleOrLevel2 =
+      this.mode === 'title' ||
+      this.mode === 'directory' ||
+      this.mode === 'extra' ||
+      this.mode === 'config' ||
+      (this.mode === 'slots' && this._slotsReturnMode === 'title');
+    if (isTitleOrLevel2) {
       this._music.update('title');
       return;
     }
@@ -1253,10 +1286,25 @@ export default {
   },
 
   openDirectory() {
+    if (this.loading || !this._progressReady) return;
     this._directoryRoute = '';
     this._directoryPage = 0;
     this.mode = 'directory';
     this.syncMusic();
+    this.refreshDirectory();
+  },
+
+  togglePreviewUnlock() {
+    this.previewUnlock = !this.previewUnlock;
+    if (this.previewUnlock) {
+      if (this._directoryRoute !== 'after') {
+        this._directoryRoute = 'after';
+        this._directoryPage = 0;
+      }
+      this.toast('已开启立即体验：可直接阅读后日谈，不影响存档');
+    } else {
+      this.toast('已关闭立即体验');
+    }
     this.refreshDirectory();
   },
 
@@ -1274,13 +1322,17 @@ export default {
     if (!this._directoryRoute) {
       all = routes.map((x) => ({ title: x[1], route: x[0], adult: x[0] === 'after' }));
     } else if (this._directoryRoute === 'after') {
-      all = (graph.afterStories || []).map((x) => ({
-        title: x.title,
-        node: x.node,
-        locked: !this._progress[x.requires],
-        requires: x.requires,
-        adult: true,
-      }));
+      all = (graph.afterStories || []).map((x) => {
+        const cleared = !!this._progress[x.requires];
+        return {
+          title: x.title,
+          node: x.node,
+          locked: !cleared && !this.previewUnlock,
+          preview: !cleared && this.previewUnlock,
+          requires: x.requires,
+          adult: true,
+        };
+      });
     } else {
       all = graph.chapters
         .filter((x) => x.route === this._directoryRoute)
@@ -1298,7 +1350,7 @@ export default {
       Object.assign({}, x, {
         id: (this._directoryRoute || 'routes') + ':' + this._directoryPage + ':' + i,
         font: FONT,
-        title: x.locked ? '未解锁 · ' + x.title : x.title,
+        title: x.locked ? '未解锁 · ' + x.title : x.preview ? '体验 · ' + x.title : x.title,
       }),
     );
     this.directoryPageLabel = '第 ' + (this._directoryPage + 1) + ' / ' + pages + ' 页';
@@ -1314,14 +1366,16 @@ export default {
       return;
     }
     if (item.locked) {
-      this.toast(HEROINE[item.requires] + '线通关后解锁');
+      this.toast(HEROINE[item.requires] + '线通关后解锁，或点击「立即体验」');
       return;
     }
     this.clearGalleryCache();
     this.clearSlotCache();
+    this._music.stop();
     this.session = create(graph, this._progress);
     this.session.node = item.node;
-    this.session.progression = 'chapter';
+    this.session.progression = item.preview ? 'preview' : 'story';
+    this.isPreviewMode = !!item.preview;
     this.cachedFile = '';
     this.frames = [];
     this._lastSprites = null;
@@ -1731,6 +1785,27 @@ text {
   color: #75493d;
   text-align: left;
   margin-bottom: 2px;
+}
+.directory-header {
+  width: 368px;
+  height: 38px;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2px;
+  flex-shrink: 0;
+}
+.directory-title-text {
+  height: 36px;
+  margin-bottom: 0px;
+}
+.preview-btn {
+  height: 34px;
+  padding: 0px 12px;
+  border-radius: 17px;
+  font-size: 18px;
+  text-align: center;
+  flex-shrink: 0;
 }
 .panel-subtitle {
   height: 22px;
